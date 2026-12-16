@@ -1,0 +1,6 @@
+openpyxl
+pandas
+psutil
+python-dotenv
+pywin32
+tkcalendar
